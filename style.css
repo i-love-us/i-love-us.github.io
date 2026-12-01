@@ -12,6 +12,14 @@ h1 {
     margin-bottom: 0;
 }
 
+p {
+    text-align: center;
+}
+
+.aside {
+    font-size: 0.75em;
+}
+
 .device-box {
     position: relative;
     display: inline-block; /* shrink-wrap so its box == the image's box exactly */
