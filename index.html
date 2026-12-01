@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <link rel="stylesheet" type="text/css" href="style.css">  
     <script src="script.js" defer></script>
     <title>News Channel Aggregate</title>
@@ -21,11 +22,23 @@
                     <img src="assets/3G_Nano_iPod.svg" alt="IPod" style="width:100%;">
                 </picture>
                 <div class="screen-box">
-                        <iframe name="iframe-screen" class="screen" 
+                        <iframe 
+                            name="iframe-screen" class="screen" 
                             src="https://www.youtube.com/embed/gCNeDWCI0vo?si=8JExTpSWaOcD4cBr&autoplay=1&enablejsapi=1" 
                             allow="accelerometer; autoplay; picture-in-picture;" 
                             referrerpolicy="strict-origin-when-cross-origin" 
-                            allowfullscreen></iframe>
+                            allowfullscreen>
+                        </iframe>
+                        <!-- <iframe
+                            id="newsPlayer"
+                            name="iframe-screen"
+                            class="screen"
+                            src="https://www.youtube.com/embed/gCNeDWCI0vo?autoplay=0&controls=1&playsinline=1"
+                            title="Live news broadcast"
+                            allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe> -->
                 </div>
                 <div>
                     <button class="remote-btn btn-back" aria-label="Previous channel"></button>
@@ -39,20 +52,21 @@
             </div>
             <div class="remote-box">
                 <ul>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/gCNeDWCI0vo?si=8JExTpSWaOcD4cBr&autoplay=1&enablejsapi=1" data-desc="Qatar-based coverage of Middle East and global affairs">Al Jazeera</a></li>
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/gCNeDWCI0vo?si=8JExTpSWaOcD4cBr&autoplay=1&controls=0&enablejsapi=1" data-desc="Qatar-based coverage of Middle East and global affairs">Al Jazeera</a></li>
                     <li><a target="iframe-screen" href="https://www.bbc.com/watch-live-news" data-desc="UK public broadcaster, international news desk">BBC</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/5vfaDsMhCF4?si=hjZU_bsDsS3x0k3J&autoplay=1&enablejsapi=1" data-desc="Canada's national broadcast news">CBC News</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/HvZt-nh9sGg?si=JqB5rOt1reqL4zVg&autoplay=1&enablejsapi=1" data-desc="French international news network, English edition">France 24</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/zaz4-_u_OHY?si=zn44k_jNiolnTaPX&autoplay=1&enablejsapi=1" data-desc="US network news coverage">NBC</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/iipR5yUp36o?si=7_BfOvSU9_daTWKo&autoplay=1&enablejsapi=1" data-desc="US network news coverage">ABC</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/Y4WnJg78JIk?si=mh2Q00lIhpmS64kA&autoplay=1&enablejsapi=1" data-desc="US network news coverage">CBS</a></li>
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/QB5BNdBFujE?si=Tu1h7jwSMoBuNy9X&autoplay=1&enablejsapi=1" data-desc="Bloomberg financial news and market analysis">Bloomberg TV</a></li> 
-                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/vYRfQo6JMxc?si=qDxpGUo8mOE6e2XO&autoplay=1&enablejsapi=1" data-desc="United Nations official global channel">UN TV</a></li>
+                    <!-- <li><a target="iframe-screen" href="https://pluto.tv/us/watch/live-tv/29775/" data-desc="UK public broadcaster, international news desk">BBC</a></li> -->
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/5vfaDsMhCF4?si=hjZU_bsDsS3x0k3J&autoplay=1&controls=0&enablejsapi=1" data-desc="Canada's national broadcast news">CBC News</a></li>
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/HvZt-nh9sGg?si=JqB5rOt1reqL4zVg&autoplay=1&controls=0&enablejsapi=1" data-desc="French international news network, English edition">France 24</a></li>
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/zaz4-_u_OHY?si=zn44k_jNiolnTaPX&autoplay=1&controls=0&enablejsapi=1" data-desc="US network news coverage">NBC</a></li>
+                    <li><a target="iframe-screen" href="https://abcnews.com/video/embed?id=abc_live11" data-desc="US network news coverage">ABC</a></li>
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/Y4WnJg78JIk?si=mh2Q00lIhpmS64kA&autoplay=1&controls=0&enablejsapi=1" data-desc="US network news coverage">CBS</a></li>
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/QB5BNdBFujE?si=Tu1h7jwSMoBuNy9X&autoplay=1&controls=0&enablejsapi=1" data-desc="Bloomberg financial news and market analysis">Bloomberg TV</a></li> 
+                    <li><a target="iframe-screen" href="https://www.youtube.com/embed/vYRfQo6JMxc?si=qDxpGUo8mOE6e2XO&autoplay=1&controls=0&enablejsapi=1" data-desc="United Nations official global channel">UN TV</a></li>
                     <!-- <li><a target="iframe-screen" href="&autoplay=1&enablejsapi=1"></a></li>                 -->
+                     <!-- <iframe src="https://abcnews.com/video/embed?id=abc_live11" width="640" height="360" allow="encrypted-media" allowFullScreen frameBorder="0"></iframe> -->
                 </ul>
             </div>
         </div>
-
     </div>
 </body>   
 </html>

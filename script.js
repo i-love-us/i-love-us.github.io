@@ -5,6 +5,14 @@ let currentIndex = 0;
 const iframe = document.querySelector('.screen');
 let isPlaying = true; // matches autoplay=1 starting state
 
+const screen = document.querySelector('.screen');
+
+document.querySelectorAll('.remote-box a').forEach(link => {
+    link.addEventListener('click', () => {
+        screen.classList.toggle('letterbox', link.href.includes('abcnews.com'));
+    });
+});
+
 function togglePause() {
     const command = isPlaying ? 'pauseVideo' : 'playVideo';
     iframe.contentWindow.postMessage(

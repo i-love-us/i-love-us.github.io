@@ -38,6 +38,8 @@ h1 {
     width: 74%;
     aspect-ratio: 4 / 3;  /* locks width:height ratio as it scales */
     z-index: 1;   /* iframe sits behind the frame artwork */
+    background: #000;   /* fills the letterbox bars */
+
 
 }
 
@@ -46,6 +48,19 @@ h1 {
      width: 100%;
      aspect-ratio: 4/3;
 }
+
+/* only used for embeds that pin a 16:9 player to the top (ABC) */
+.screen.letterbox {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 75%;                 /* 16:9 inside a 4:3 box: (9/16) / (3/4) = 75% */
+    transform: translateY(-50%); /* vertically centers the player */
+    border: none;
+}
+
+
 .remote-box {
 
         border: 5px solid greenyellow;
